@@ -1,0 +1,29 @@
+body{
+    background:linear-gradient(135deg,#111,#444);
+    color:white;
+    font-family:Arial;
+    text-align:center;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+h1{
+    font-size:40px;
+}
+
+#result{
+    margin:30px;
+    padding:20px;
+    background:#ffffff22;
+    border-radius:15px;
+}
+
+button,select{
+    padding:15px;
+    font-size:18px;
+    border-radius:10px;
+    margin:10px;
+    cursor:pointer;
+}
